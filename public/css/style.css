@@ -1,0 +1,72 @@
+@font-face {
+    font-family: 'DomBoldBT';
+    src: url('/fonts/DOMB.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* h1,h2,h3,h4,h5,h6,p, input{
+font-family: 'DomBoldBT' !important;
+} */
+
+/* body {
+    font-family: 'domboldbt', sans-serif !important;
+  } */
+
+  @media screen and (max-width: 767px) {
+    table {
+        border: 0;
+    }
+    table thead {
+        display: none;
+    }
+    table tr {
+        margin-bottom: 10px;
+        display: block;
+        border-bottom: 2px solid #ddd;
+    }
+    table td {
+        display: block;
+        text-align: right;
+        font-size: 13px;
+        border-bottom: 1px dotted #ccc;
+    }
+    table td:last-child {
+        border-bottom: 0;
+    }
+    table td:before {
+        content: attr(data-label);
+        float: left;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    .btn-pagination {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    td[data-label="Actions"] .d-flex {
+        flex-direction: row !important;
+        justify-content: flex-end !important;
+    }
+
+    td[data-label="Actions"] .btn {
+        margin-left: 5px;
+        margin-bottom: 5px;
+    }
+
+    .signature {
+        width: 350px !important;
+    }
+
+}
+
+.signature {
+    border:1px solid #000;
+    width: 400px; 
+    height: 200px;
+}
+
+
